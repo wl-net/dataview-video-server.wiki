@@ -4,4 +4,4 @@ Early iterations of WLNet Video did not actually rely on RTP but instead streame
 
 ## Current Issues
 
-* Currently the RTP transport does not support setting the local address, which results in multicast traffic being sent to the entire network.
+* Currently the RTP transport does not support setting the local address, which results in multicast traffic being sent to the entire network. This can be worked around by setting a route for RTP traffic, e.g. /sbin/ip route add 224.0.0.0/4 dev br0
